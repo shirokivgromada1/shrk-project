@@ -1,4 +1,7 @@
 module.exports = {
+  // Lets the server build into a separate folder while the live site keeps
+  // serving from .next (see deploy.sh on the server). Unset = default ".next".
+  distDir: process.env.NEXT_DIST_DIR || ".next",
   sassOptions: {
     prependData: `@import "pages/variables.scss";`,
   },
