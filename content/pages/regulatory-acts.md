@@ -1,7 +1,7 @@
 ---
 title: regulatory-acts
 components:
-  - title: 'Регуляторна діяльність '
+  - title: Регуляторна діяльність ка
     subtitle: ''
     notMain: false
     order:
