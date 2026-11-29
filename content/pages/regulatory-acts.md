@@ -1,7 +1,7 @@
 ---
 title: regulatory-acts
 components:
-  - title: Регуляторна діяльність
+  - title: privet
     subtitle: ''
     notMain: false
     order:
