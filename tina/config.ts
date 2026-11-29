@@ -35,6 +35,16 @@ const config = defineConfig({
 		publicFolder: "public",
 		outputFolder: "admin",
 	},
+	// TinaCloud search in the admin. The indexer token is only used by the CLI
+	// at build time; keep it out of the (public) repo and pass it via env.
+	search: {
+		tina: {
+			indexerToken: process.env.TINA_SEARCH_TOKEN,
+			stopwordLanguages: ["ukr", "rus", "eng"],
+		},
+		indexBatchSize: 100,
+		maxSearchIndexFieldLength: 100,
+	},
 	schema: {
 		collections: [
 			roles,
