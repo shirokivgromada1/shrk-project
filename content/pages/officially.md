@@ -20,7 +20,7 @@ components:
       - title: Петиціі
         richText: online
         link: 'https://petition.e-dem.ua/shyroke'
-      - title: Сесійні засідання Широківської сільської ради (Відео)
+      - title: 'Сесійні засідання Широківської сільської ради '
         link: 'https://shtg.gov.ua/shyroke-session'
       - title: 'Регуляторна дільність '
         link: 'https://shtg.gov.ua/regulatory-acts'
