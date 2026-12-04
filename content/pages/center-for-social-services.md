@@ -47,6 +47,7 @@ components:
         url: 'https://shtg.gov.ua/socialreportjanuaryaugust2026'
       - title: 'Дані щодо забезпечення осіб/сімей, які належать до вразливих груп населення або перебувають у складних життєвих обставинах, соціальними послугами (січень-вересень 2026)'
         url: 'https://shtg.gov.ua/socialreportjanuaryseptember2026'
+      - title: 'Дані щодо забезпечення осіб/сімей, які належать до вразливих груп населення або перебувають у складних життєвих обставинах, соціальними послугами (січень-листопад 2026)'
       - title: Додаток 9
         link: /uploads/social_inform_Appendix 9.xls
     _template: HeadOrders
