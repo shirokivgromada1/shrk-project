@@ -49,6 +49,11 @@ components:
     taxiTitle: 'Також в комунальній установі працює СОЦІАЛЬНЕ ТАКСІ. '
     taxiSubtitle: В його рамках водій КУ підвозить малорухливих жителів та осіб з інвалідністю до об’єктів соціальної інфраструктури.
     _template: SocialServicesCenter
+  - title: ''
+    document:
+      - title: ЗВІТ ПРО РЕЗУЛЬТАТИ ВИЗНАЧЕННЯ ПОТРЕБ НАСЕЛЕННЯ ШИРОКІВСЬКОЇ ТЕРИТОРИАЛЬНОЇ ГРОМАДИ ЗАПОРІВЗЬКОГО РАЙОНУ ЗАПОРІЗЬКОЇ ОБЛАСТІ У СОЦІАЛЬНИХ ПОСЛУГАХ СТАНОМ НА 1 ЖОВТНЯ 2026 РОКУ
+        link: 'https://shtg.gov.ua/news/405c85765e2633e4b0c4d85cb3dfc527f259f9b0'
+    _template: Documents
   - order:
       - title: 'Інформаційна картка послуги догляд вдома:'
         link: /uploads/all-services/social-protection/center-for-social-services-of-shirokivska-hromada/Informatsiyna-kartka-dohliad-vdoma.pdf
