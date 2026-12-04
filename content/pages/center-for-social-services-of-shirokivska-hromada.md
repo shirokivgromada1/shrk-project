@@ -56,7 +56,8 @@ components:
         link: /uploads/all-services/social-protection/center-for-social-services-of-shirokivska-hromada/Informatsiyna-kartka-viddilennia-sotsial-noi-roboty-z-simiamy-dit-my-ta-pil-hovymy-katehoriiamy-naselennia-1.pdf
       - title: Додаток 9
         url: 'https://assets.tina.io/6c97d0e5-ee25-40cc-b8a4-86f5e434ecde/social_inform_Appendix 9.xls'
-      - {}
+      - title: 'Дані щодо забезпечення осіб/сімей, які належать до вразливих груп населення або перебувають у складних життєвих обставинах, соціальними послугами (січень-грудень 2025)'
+        url: 'https://shtg.gov.ua/socialreportjanuarydecember2025'
       - {}
     _template: HeadOrders
 ---
