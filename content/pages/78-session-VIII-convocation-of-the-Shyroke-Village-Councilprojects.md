@@ -11,7 +11,8 @@ components:
         link: /uploads/project_78_clinic-structure.doc
       - title: Про надання дозволу на відрядження депутата Широківської сільської ради Запорізького району Запорізької області за кордон
         link: /uploads/project_78_assignment.docx
-      - {}
+      - title: Про дострокове припинення повноважень депутата Широківської сільської ради Запорізького району Запорізької області
+        link: /uploads/project_78_powers-of-a-deputy.docx
       - {}
       - {}
       - {}
