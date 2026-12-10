@@ -63,7 +63,8 @@ components:
         link: /uploads/Project_78_Land-Management-for-Vidradnenske.doc
       - title: Про найменування вулиць в складі обслуговуючого садівничого кооперативу «Гідробудівник» Широківської сільської ради Запорізького району Запорізької області
         link: /uploads/Project_78_Hydrobuilder.doc
-      - {}
+      - title: Про затвердження передавального акту Широківської гімназії Широківської сільської ради Запорізького району Запорізької області
+        link: /uploads/Project_78_Shyroke-Gymnasium.docx
       - {}
     _template: HeadOrders
 ---
