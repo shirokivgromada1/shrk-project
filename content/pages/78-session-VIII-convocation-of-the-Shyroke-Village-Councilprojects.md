@@ -61,7 +61,8 @@ components:
         link: /uploads/Project_78_Termination-of-Lease.docx
       - title: 'Про затвердження проекту землеустрою щодо відведення в оренду земельної ділянки ПРИВАТНОГО АКЦІОНЕРНОГО ТОВАРИСТВА «ВІДРАДНЕНСЬКЕ» '
         link: /uploads/Project_78_Land-Management-for-Vidradnenske.doc
-      - {}
+      - title: Про найменування вулиць в складі обслуговуючого садівничого кооперативу «Гідробудівник» Широківської сільської ради Запорізького району Запорізької області
+        link: /uploads/Project_78_Hydrobuilder.doc
       - {}
       - {}
     _template: HeadOrders
