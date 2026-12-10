@@ -53,7 +53,8 @@ components:
         link: /uploads/Project_78_Amendments-to-the-Rules-of-Procedure.docx
       - title: 'Про визнання рішення Широківської сільської ради Запорізького району Запорізької області від 09.09.2019 № 2 «Про затвердження Положення про консультації з громадськістю в Широківській сільській раді Запорізького району Запорізької області» таким, що втратило чинність'
         link: /uploads/Project_78_Public-Consultations.doc
-      - {}
+      - title: Про затвердження  меморандумів
+        link: /uploads/project_78_memorandums.docx
       - {}
       - {}
       - {}
