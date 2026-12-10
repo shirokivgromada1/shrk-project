@@ -59,7 +59,8 @@ components:
         link: /uploads/Project_78_Administrative_Services.docx
       - title: Про дострокове розірвання договору оренди земельної ділянки за взаємною згодою сторін з гр. Правосуд Ю.М.
         link: /uploads/Project_78_Termination-of-Lease.docx
-      - {}
+      - title: 'Про затвердження проекту землеустрою щодо відведення в оренду земельної ділянки ПРИВАТНОГО АКЦІОНЕРНОГО ТОВАРИСТВА «ВІДРАДНЕНСЬКЕ» '
+        link: /uploads/Project_78_Land-Management-for-Vidradnenske.doc
       - {}
       - {}
       - {}
