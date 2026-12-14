@@ -48,6 +48,7 @@ components:
       - title: Рішення №349 від 03.12.2026 року
         link: '/uploads/Decision-No.-349-dated-December-3,-2026.docx'
       - title: Рішення №350 від 03.12.2026 року
+        link: '/uploads/Decision-No.-350-dated-December-3,-2026.docx'
       - title: Рішення №351 від 03.12.2026 року
       - title: Рішення №352 від 03.12.2026 року
       - title: Рішення №353 від 03.12.2026 року
