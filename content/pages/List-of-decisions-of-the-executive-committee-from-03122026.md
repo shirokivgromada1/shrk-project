@@ -8,6 +8,7 @@ components:
       - title: Рішення №329 від 03.12.2026 року
         link: '/uploads/Decision-No.-329-dated-December-3,-2026.docx'
       - title: Рішення №330 від 03.12.2026 року
+        link: '/uploads/Decision-No.-330-dated-December-3,-2026.docx'
       - title: Рішення №331 від 03.12.2026 року
       - title: Рішення №332 від 03.12.2026 року
       - title: Рішення №333 від 03.12.2026 року
