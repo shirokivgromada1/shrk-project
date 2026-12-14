@@ -71,7 +71,8 @@ components:
         link: /uploads/Project_78_pedagogical-staff.docx
       - title: Про затвердження передавального акта Лукашівської гімназії «Мрія» Широківської сільської ради Запорізького району Запорізької області
         link: /uploads/Project_78_Lukashivska-Gymnasium.docx
-      - {}
+      - title: Про затвердження звітів постійних комісій Широківської сільської ради Запорізького району Запорізької області про роботу за 2026 рік та планів роботи постійних комісій на 2027 рік
+        link: /uploads/Project_78_standing-committees.docx
     _template: HeadOrders
 ---
 
