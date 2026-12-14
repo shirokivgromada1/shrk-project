@@ -30,6 +30,7 @@ components:
       - title: Рішення №340 від 03.12.2026 року
         link: '/uploads/Decision-No.-340-dated-December-3,-2026.docx'
       - title: Рішення №341 від 03.12.2026 року
+        link: '/uploads/Decision-No.-341-dated-December-3,-2026.docx'
       - title: Рішення №342 від 03.12.2026 року
       - title: Рішення №343 від 03.12.2026 року
       - title: Рішення №344 від 03.12.2026 року
