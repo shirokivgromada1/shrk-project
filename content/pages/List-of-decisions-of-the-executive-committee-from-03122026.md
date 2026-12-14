@@ -42,6 +42,7 @@ components:
       - title: Рішення №346 від 03.12.2026 року
         link: '/uploads/Decision-No.-346-dated-December-3,-2026.docx'
       - title: Рішення №347 від 03.12.2026 року
+        link: '/uploads/Decision-No.-347-dated-December-3,-2026.docx'
       - title: Рішення №348 від 03.12.2026 року
       - title: Рішення №349 від 03.12.2026 року
       - title: Рішення №350 від 03.12.2026 року
