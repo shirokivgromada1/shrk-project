@@ -16,6 +16,7 @@ components:
       - title: Рішення №333 від 03.12.2026 року
         link: '/uploads/Decision-No.-333-dated-December-3,-2026.docx'
       - title: Рішення №334 від 03.12.2026 року
+        link: '/uploads/Decision-No.-334-dated-December-3,-2026.docx'
       - title: Рішення №335 від 03.12.2026 року
       - title: Рішення №336 від 03.12.2026 року
       - title: Рішення №337 від 03.12.2026 року
