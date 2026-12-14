@@ -65,6 +65,11 @@ components:
         link: /uploads/Project_78_Hydrobuilder.doc
       - title: Про затвердження передавального акту Широківської гімназії Широківської сільської ради Запорізького району Запорізької області
         link: /uploads/Project_78_Shyroke-Gymnasium.docx
+      - title: Про затвердження технічної документації та передачу у власність земельної ділянки гр. Мозуль Г.Г.
+        link: /uploads/Project_78_technical-documentation-Mosul.doc
+      - title: Про погодження  персонального переліку  педагогічних працівників
+        link: /uploads/Project_78_pedagogical-staff.docx
+      - {}
       - {}
     _template: HeadOrders
 ---
