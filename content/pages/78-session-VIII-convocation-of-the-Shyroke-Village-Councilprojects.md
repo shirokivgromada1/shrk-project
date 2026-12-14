@@ -69,7 +69,8 @@ components:
         link: /uploads/Project_78_technical-documentation-Mosul.doc
       - title: Про погодження  персонального переліку  педагогічних працівників
         link: /uploads/Project_78_pedagogical-staff.docx
-      - {}
+      - title: Про затвердження передавального акта Лукашівської гімназії «Мрія» Широківської сільської ради Запорізького району Запорізької області
+        link: /uploads/Project_78_Lukashivska-Gymnasium.docx
       - {}
     _template: HeadOrders
 ---
