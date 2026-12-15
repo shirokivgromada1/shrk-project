@@ -47,7 +47,7 @@ components:
         date: Рішення №7 від 9 червня 2026 року
         link: '/uploads/Decision No. 7 dated June 9, 2026, on Amending the Program for Supporting Defense Capability for 2025–2027.docx'
       - name: 'Додатки до Програми розвитку житлово-комунального господарства, соціальної інфраструктури та благоустрою населених пунктів Широківської територіальної громади Запорізького району Запорізької області на 2025-2027 роки'
-        link: /uploads/Housing and Communal Services Program 05052026_appendix.xlsx
+        link: '/uploads/Appendices-1–5-to-the-Housing-and-Communal-Services-Program-for-2025–2027-(Decision-No.-5-dated-May-5,-2026).xlsx'
       - name: 'Про внесення змін та доповнень до Програми розвитку житлово-комунального господарства, соціальної інфраструктури та благоустрою населених пунктів Широківської територіальної громади Запорізького району Запорізької області на 2025-2027 роки'
         date: Рішення №5 від 5 травня 2026 року
         link: /uploads/Housing and Communal Services Program 05052026.doc
