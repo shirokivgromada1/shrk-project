@@ -8,7 +8,8 @@ components:
       - {}
       - {}
       - {}
-      - {}
+      - title: Звіт про виконання фінансового плану КП БВС за І півріччя 2026 року
+        link: /uploads/Report-on-the-Execution-of-the-Financial-Plan-of-KP-BVS-for-the-First-Half-of-2026.xls
       - title: Звiт про виконання фінансового плану КП Аптека за І півріччя 2026 року
         link: /uploads/Report-on-the-Execution-of-the-Financial-Plan-of-the-Municipal-Enterprise-Pharmacy-for-the-First-Half-of-2026.xls
       - title: Звiт про виконання фінансового плану КНП Клініка Сімейний лікар за І півріччя 2026 року
