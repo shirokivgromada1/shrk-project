@@ -7,7 +7,8 @@ components:
       - {}
       - {}
       - {}
-      - {}
+      - title: Звіт про виконання фінансового плану СКП ОЖКП та РС за І півріччя 2026 року
+        link: /uploads/Report-on-the-Execution-of-the-Financial-Plan-of-the-Municipal-Specialized-Enterprise-for-Housing-and-Communal-Services-and-Repair-Construction-Works-for-the-First-Half-of-2026.xlsx
       - title: Звіт про виконання фінансового плану КП БВС за І півріччя 2026 року
         link: /uploads/Report-on-the-Execution-of-the-Financial-Plan-of-KP-BVS-for-the-First-Half-of-2026.xls
       - title: Звiт про виконання фінансового плану КП Аптека за І півріччя 2026 року
