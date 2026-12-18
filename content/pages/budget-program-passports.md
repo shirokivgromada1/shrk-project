@@ -8,7 +8,8 @@ components:
       - {}
       - {}
       - {}
-      - {}
+      - title: Паспорт бюджетної програми на 2026 рік КПКВК 0117330 - зміни 05.11.2026
+        link: '/uploads/Budget-Program-Passport-for-2026,-Code-0117330-—-Amendments-as-of-November-5,-2026.xlsx'
       - title: Паспорт бюджетної програми на 2026 рік КПКВК 0116030 - зміни 05.11.2026
         link: '/uploads/Budget-Program-Passport-for-2026-(KPKVK-0116030)-–-Amendments-as-of-November-5,-2026.xlsx'
       - title: Паспорт бюджетної програми на 2026 рік КПКВК 0116020 - зміни 05.11.2026
