@@ -21,7 +21,8 @@ components:
       - {}
       - {}
       - {}
-      - {}
+      - title: Наказ від 16.11.2026 №39-од КПК 16
+        link: '/uploads/Order-dated-November-16,-2026,-No.-39-od,-KPK-16.docx'
       - title: Наказ від 16.11.2026 №21 КПК 37
         link: '/uploads/Order-dated-November-16,-2026,-No.-21,-CPC-37.docx'
       - title: 'Паспорти бюджетних програм на 2026 рік КПКВК 1610160, 1616030 - зміни 01.10.2026'
