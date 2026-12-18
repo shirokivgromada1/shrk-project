@@ -20,7 +20,8 @@ components:
       - {}
       - {}
       - {}
-      - {}
+      - title: Розпорядження від 18.11.2026 №243 сільська рада
+        link: '/uploads/Village-Council-Order-No.-243-dated-November-18,-2026.docx'
       - title: Наказ від 16.11.2026 №39-од КПК 16
         link: '/uploads/Order-dated-November-16,-2026,-No.-39-od,-KPK-16.docx'
       - title: Наказ від 16.11.2026 №21 КПК 37
