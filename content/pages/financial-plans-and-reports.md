@@ -12,7 +12,8 @@ components:
       - {}
       - {}
       - {}
-      - {}
+      - title: Звiт про виконання фінансового плану КП Аптека за І квартал 2026 року
+        link: /uploads/Report-on-the-Execution-of-the-Financial-Plan-of-the-Municipal-Enterprise-Pharmacy-for-the-1st-Quarter-of-2026.xls
       - title: Звiт про виконання фінансового плану КНП Клініка Сімейний лікар за І квартал 2026 року
         link: /uploads/Report-on-the-Execution-of-the-Financial-Plan-of-the-Municipal-Non-Profit-Enterprise-Family-Doctor-Clinic-for-the-1st-Quarter-of-2026.xls
       - title: Звіт про виконання фінансового плану СКП ОЖКП та РС за І квартал 2026 року
