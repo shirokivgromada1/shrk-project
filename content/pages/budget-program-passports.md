@@ -22,7 +22,8 @@ components:
       - {}
       - {}
       - {}
-      - {}
+      - title: Наказ від 16.11.2026 №21 КПК 37
+        link: '/uploads/Order-dated-November-16,-2026,-No.-21,-CPC-37.docx'
       - title: 'Паспорти бюджетних програм на 2026 рік КПКВК 1610160, 1616030 - зміни 01.10.2026'
         link: '/uploads/Budget Program Passports for 2026 (KPKVK 1610160, 1616030) – Amendments as of October 1, 2026.xlsx'
       - title: Паспорт бюджетної програми на  2026 рік КПКВК 0110150 - зміни 01.10.2026
