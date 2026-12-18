@@ -5,7 +5,8 @@ components:
     order:
       - {}
       - {}
-      - {}
+      - title: Звiт про виконання фінансового плану КП Аптека за 9 місяців 2026 року
+        link: /uploads/Report-on-the-Execution-of-the-Financial-Plan-of-the-Municipal-Enterprise-Pharmacy-for-the-9-Months-of-2026.xls
       - title: Звiт про виконання фінансового плану КНП Клініка Сімейний лікар  за 9 місяців 2026 року
         link: /uploads/Report-on-the-Execution-of-the-Financial-Plan-of-the-Municipal-Non-Profit-Enterprise-Family-Doctor-Clinic-for-the-9-Months-of-2026.xls
       - title: Звіт про виконання фінансового плану СКП ОЖКП та РС за І півріччя 2026 року
