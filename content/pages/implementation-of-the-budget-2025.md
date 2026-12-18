@@ -4,6 +4,7 @@ components:
   - title: 'Виконання бюджету '
     order:
       - title: Інформація про виконання місцевого бюджету за січень-листопад 2026 року
+        link: /uploads/Information-on-the-execution-of-the-local-budget-for-January–November-2026.xlsx
       - title: Інформація про виконання місцевого бюджету за січень-жовтень 2026 року
         link: /uploads/Information-on-the-execution-of-the-local-budget-for-January–October-2026.xlsx
       - title: Додатки до інформації про виконання бюджету за 9 місяців 2026 року
