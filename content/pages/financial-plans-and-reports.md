@@ -3,7 +3,8 @@ title: financial-plans-and-reports
 components:
   - title: Фінансові плани КП та звіти
     order:
-      - {}
+      - title: Звіт про виконання фінансового плану СКП ОЖКП та РС за 9 місяців 2026 року
+        link: /uploads/Report-on-the-Execution-of-the-Financial-Plan-of-SKP-OZHKP-ta-RS-for-the-9-Months-of-2026.xlsx
       - title: Звіт про виконання фінансового плану КП БВС за 9 місяців  2026 року
         link: /uploads/Report-on-the-Execution-of-the-Financial-Plan-of-KP-BVS-for-the-First-9-Months-of-2026.xls
       - title: Звiт про виконання фінансового плану КП Аптека за 9 місяців 2026 року
