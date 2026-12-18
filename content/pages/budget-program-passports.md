@@ -3,7 +3,8 @@ title: budget-program-passports
 components:
   - title: ' Паспорти бюджетних програм'
     order:
-      - {}
+      - title: 'Паспорти бюджетних програм на 2026 рік КПКВК 1610160, 1616030 - зміни 05.11.2026'
+        link: '/uploads/Budget-Program-Passports-for-2026-(KPKVK-1610160,-1616030)-–-Amendments-dated-November-5,-2026.xlsx'
       - title: Паспорт бюджетної програми на 2026 рік КПКВК 3710160 - зміни 05.11.2026
         link: '/uploads/Budget-Program-Passport-for-2026-(KPKVK-3710160)-–-Amendments-as-of-November-5,-2026.xlsx'
       - title: Паспорт бюджетної програми на 2026 рік КПКВК 0118130 - зміни 05.11.2026
