@@ -3,6 +3,9 @@ title: implementation of the budget 2025
 components:
   - title: 'Виконання бюджету '
     order:
+      - title: Інформація про виконання місцевого бюджету за січень-листопад 2026 року
+      - title: Інформація про виконання місцевого бюджету за січень-жовтень 2026 року
+        link: /uploads/Information-on-the-execution-of-the-local-budget-for-January–October-2026.xlsx
       - title: Додатки до інформації про виконання бюджету за 9 місяців 2026 року
         link: /uploads/Appendices to the information on budget execution for the first 9 months of 2026.xlsx
       - title: Звіт про виконання бюджету за 9 місяців 2026 року
