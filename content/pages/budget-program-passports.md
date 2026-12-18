@@ -19,7 +19,8 @@ components:
       - {}
       - {}
       - {}
-      - {}
+      - title: Паспорт бюджетної програми на 2026 рік КПКВК 0110150 - зміни 05.11.2026
+        link: '/uploads/Budget-Program-Passport-for-2026,-Code-0110150-—-amendments-dated-November-5,-2026.xlsx'
       - title: Розпорядження від 18.11.2026 №243 сільська рада
         link: '/uploads/Village-Council-Order-No.-243-dated-November-18,-2026.docx'
       - title: Наказ від 16.11.2026 №39-од КПК 16
