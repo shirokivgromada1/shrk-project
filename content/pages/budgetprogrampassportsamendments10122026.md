@@ -12,7 +12,8 @@ components:
         link: '/uploads/Order-No.-44-od-dated-December-22,-2026,-KPK-16.docx'
       - title: Паспорт бюджетної програми на 2026 рік КПКВК 0110150 - зміни 10.12.2026
         link: '/uploads/Budget-Program-Passport-for-2026-(KPKVK-0110150)-–-Amendments-of-December-10,-2026.xlsx'
-      - {}
+      - title: Паспорт бюджетної програми на 2026 рік КПКВК 0111021 - зміни 10.12.2026
+        link: '/uploads/Budget-Program-Passport-for-2026,-Code-0111021-—-Amendments-dated-December-10,-2026.xlsx'
       - {}
       - {}
       - {}
