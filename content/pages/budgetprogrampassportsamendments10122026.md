@@ -10,7 +10,8 @@ components:
         link: '/uploads/Order-No.-24-KPK-37-dated-December-15,-2026.docx'
       - title: Наказ від 22.12.2026 року №44-од КПК 16
         link: '/uploads/Order-No.-44-od-dated-December-22,-2026,-KPK-16.docx'
-      - {}
+      - title: Паспорт бюджетної програми на 2026 рік КПКВК 0110150 - зміни 10.12.2026
+        link: '/uploads/Budget-Program-Passport-for-2026-(KPKVK-0110150)-–-Amendments-of-December-10,-2026.xlsx'
       - {}
       - {}
       - {}
