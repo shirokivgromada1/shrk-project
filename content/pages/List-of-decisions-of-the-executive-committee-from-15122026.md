@@ -6,6 +6,7 @@ components:
       - title: Перелік рішень виконавчого комітету №33 від 15.12.2026 року
         link: '/uploads/List-of-Executive-Committee-Decisions-No.-33-dated-December-15,-2026.docx'
       - title: Рішення №354 від 15.12.2026 року
+        link: '/uploads/Decision-No.-354-dated-December-15,-2026.docx'
       - title: Рішення №355 від 15.12.2026 року
       - title: Рішення №356 від 15.12.2026 року
       - title: Рішення №357 від 15.12.2026 року
