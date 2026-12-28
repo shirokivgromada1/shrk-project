@@ -3,6 +3,9 @@ title: budget-program-passports
 components:
   - title: ' Паспорти бюджетних програм'
     order:
+      - title: Паспорти бюджетних програм — зміни 10.12.2026
+        url: 'https://shtg.gov.ua/budgetprogrampassportsamendments10122026'
+        buttonText: Перейти
       - title: 'Паспорти бюджетних програм на 2026 рік КПКВК 1610160, 1616030 - зміни 05.11.2026'
         link: '/uploads/Budget-Program-Passports-for-2026-(KPKVK-1610160,-1616030)-–-Amendments-dated-November-5,-2026.xlsx'
       - title: Паспорт бюджетної програми на 2026 рік КПКВК 3710160 - зміни 05.11.2026
