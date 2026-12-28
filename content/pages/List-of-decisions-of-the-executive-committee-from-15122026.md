@@ -18,6 +18,7 @@ components:
       - title: Рішення №359 від 15.12.2026 року
         link: '/uploads/Decision-No.-359-dated-December-15,-2026.docx'
       - title: Рішення №360 від 15.12.2026 року
+        link: '/uploads/Decision-No.-360-dated-December-15,-2026.docx'
       - title: Рішення №361 від 15.12.2026 року
       - title: Рішення №362 від 15.12.2026 року
       - title: Рішення №363 від 15.12.2026 року
