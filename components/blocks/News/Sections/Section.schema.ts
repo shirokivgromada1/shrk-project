@@ -1,3 +1,4 @@
+import { ReferenceByTitle } from "@/tina/components/ReferenceByTitle";
 import { Template } from "tinacms";
 
 export const newsSectionsComponentSchema: Template = {
@@ -23,6 +24,7 @@ export const newsSectionsComponentSchema: Template = {
           name: "category",
           type: "reference",
           collections: ["newsCategories"],
+          ui: { component: ReferenceByTitle },
         },
         {
           label: "Variant",

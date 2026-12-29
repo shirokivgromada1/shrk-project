@@ -1,3 +1,4 @@
+import { ReferenceByTitle } from "@/tina/components/ReferenceByTitle";
 import { Template } from "tinacms";
 
 export const infoPagesComponentSchema: Template = {
@@ -28,6 +29,7 @@ export const infoPagesComponentSchema: Template = {
           name: "page",
           type: "reference",
           collections: ["page"],
+          ui: { component: ReferenceByTitle },
         },
         {
           label: "Image",

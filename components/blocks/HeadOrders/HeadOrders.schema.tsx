@@ -30,6 +30,7 @@ export const headOrdersSchema: Template = {
       label: "Order",
       name: "order",
       list: true,
+      addItemBehavior: "prepend",
       ui: {
         itemProps: (item) => {
           return { label: item?.title };

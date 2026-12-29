@@ -1,3 +1,4 @@
+import { ReferenceByTitle } from "@/tina/components/ReferenceByTitle";
 import { FieldCollection } from "../types";
 import { sectionsTemplate } from "./util/sectionsTemplate";
 import slugify from "slugify";
@@ -82,6 +83,7 @@ export const departmentPeople: FieldCollection = {
       name: "role",
       type: "reference",
       collections: ["roles"],
+      ui: { component: ReferenceByTitle },
     },
     {
       label: "Функції",

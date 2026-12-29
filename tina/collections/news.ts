@@ -1,3 +1,4 @@
+import { ReferenceByTitle } from "@/tina/components/ReferenceByTitle";
 import { FieldCollection } from "../types"
 import CryptoJS from "crypto-js"
 
@@ -78,6 +79,7 @@ export const news: FieldCollection = {
 							label: "Category",
 							name: "category",
 							collections: ["newsCategories"],
+							ui: { component: ReferenceByTitle },
 						},
 					],
 				},

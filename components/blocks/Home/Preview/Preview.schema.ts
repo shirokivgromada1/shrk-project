@@ -1,3 +1,4 @@
+import { ReferenceByTitle } from "@/tina/components/ReferenceByTitle";
 import { Template } from "tinacms";
 
 export const previewComponentSchema: Template = {
@@ -56,6 +57,7 @@ export const previewComponentSchema: Template = {
           name: "news",
           type: "reference",
           collections: ["news"],
+          ui: { component: ReferenceByTitle },
         },
       ],
     },
