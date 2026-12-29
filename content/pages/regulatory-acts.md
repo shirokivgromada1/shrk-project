@@ -6,7 +6,8 @@ components:
     notMain: false
     order:
       - title: 'Про встановлення ставок та пільг із сплати податку на нерухоме майно, відмінне від земельної ділянки у Широківській сільській раді Запорізького району Запорізької області'
-        link: '/uploads/Рішення від 30.06.2021 №1 Про встановлення ставок та пільг із сплати податку на нерухоме майно, відмінне від земельної ділянки у Широківській сільській раді Запорізького району Запорізької області.pdf'
+        url: 'https://shtg.gov.ua/On-Establishing-Rates-and-Tax-Benefits-for-the-Payment-of-Property-Tax-on-Real-Estate-Other-Than-Land-Plots-in-the-Shyroke-Village-Council-of-Zaporizhzhia-District-Zaporizhzhia-Region'
+        buttonText: 'Перейти '
       - title: Про затвердження Правил утримання домашніх тварин
         url: 'https://shtg.gov.ua/regulatory-act-animal-keeping-rules'
         buttonText: Перейти
