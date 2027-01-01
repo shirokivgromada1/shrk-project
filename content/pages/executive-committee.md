@@ -70,6 +70,9 @@ components:
     subtitle: ''
     notMain: false
     order:
+      - title: Виконавчий комітет від 22.12.2026 року №34
+        url: 'https://shtg.gov.ua/List-of-decisions-of-the-executive-committee-from-22122026'
+        buttonText: Перейти
       - title: Виконавчий комітет від 15.12.2026 року №33
         url: 'https://shtg.gov.ua/List-of-decisions-of-the-executive-committee-from-15122026'
         buttonText: Перейти
