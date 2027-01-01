@@ -8,6 +8,7 @@ components:
       - title: Рішення №365 від 22.12.2026 року
         link: '/uploads/Decision-No.-365-dated-December-22,-2026.docx'
       - title: Рішення №366 від 22.12.2026 року
+        link: '/uploads/Decision-No.-366-dated-December-22,-2026.docx'
       - title: Рішення №367 від 22.12.2026 року
     _template: HeadOrders
 ---
