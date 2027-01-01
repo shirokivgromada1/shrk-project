@@ -3,6 +3,8 @@ title: Community-budget-2026
 components:
   - title: БЮДЖЕТ ШИРОКІВСЬКОЇ ГРОМАДИ - 2026
     order:
+      - title: Актуальний бюджет громади на 2026 рік (з усіма змінами та доповненнями) станом на 10.12.2026 року (дата оприлюднення 16.12.2026)
+        link: '/uploads/Current-community-budget-for-2026-(with-all-amendments-and-additions)-as-of-December-10,-2026.doc'
       - title: Додатки до рішення від 10.12.2026  № 21  Про місцевий бюджет на 2026 рік
         link: '/uploads/Annexes-to-the-Decision-dated-December-10,-2026,-No.-21,-On-the-Local-Budget-for-2026.xlsx'
       - title: рішення від 10.12.2026 № 21 Про внесення змін до місцевого бюджету на 2026 рік (дата оприлюднення 16.12.2026)
