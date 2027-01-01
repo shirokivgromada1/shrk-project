@@ -22,6 +22,7 @@ components:
     subtitle: ''
     order:
       - title: БЮДЖЕТ ШИРОКІВСЬКОЇ ГРОМАДИ — 2027
+        url: 'https://shtg.gov.ua/Community-budget-2027'
         buttonText: Перейти
       - title: БЮДЖЕТ ШИРОКІВСЬКОЇ ГРОМАДИ — 2026
         url: 'https://shtg.gov.ua/Community-budget-2026'
